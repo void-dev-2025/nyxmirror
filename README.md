@@ -14,7 +14,7 @@ NyxMirror is a small, no-nonsense CLI for keeping clean mirrors of the repositor
 
 ```bash
 # from source
-git clone https://github.com/<you>/nyxmirror.git
+git clone https://github.com/void-dev-2025/nyxmirror.git
 cd nyxmirror
 python -m pip install -e .
 ```

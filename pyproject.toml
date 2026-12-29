@@ -23,6 +23,10 @@ classifiers = [
 ]
 dependencies = []
 
+[project.urls]
+Repository = "https://github.com/void-dev-2025/nyxmirror"
+Issues = "https://github.com/void-dev-2025/nyxmirror/issues"
+
 [project.scripts]
 nyxmirror = "nyxmirror.cli:main"
 
